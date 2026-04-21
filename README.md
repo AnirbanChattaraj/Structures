@@ -43,3 +43,5 @@ Use typedef to simplify structure declarations.
 Create an array of structures, update a record (search by roll number), and display updated data.
 
 💡 “Mastering structures is not about syntax—it's about learning how to organize data and think clearly.”
+
+Author>>Anirban Chattaraj
