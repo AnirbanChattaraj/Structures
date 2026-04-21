@@ -23,23 +23,41 @@ Learn to pass structures to functions
 Gain confidence using pointers with structures
 Build logic without relying on advanced topics
 📂 Problem Set
-🔹 Basic Level
+🔹 Basic Level:-
+
 Define a structure Student with name, roll, and marks. Take input and print details.
+
 Create an array of 3 Student structures and display all records.
+
+
 Define a structure Rectangle and calculate area and perimeter.
+
 Create a structure Time and display it in HH:MM:SS format.
+
 Create a structure Person and print only those with age greater than 18.
-🔹 Intermediate Level
+
+🔹 Intermediate Level:-
+
 Store marks of 3 subjects in a Student structure and calculate total & average.
+
 Find the student with the highest marks (without sorting).
+
 Create a Complex structure and perform addition of two complex numbers.
+
 Implement a nested structure: Date inside Employee. Display full details.
+
 Use a pointer to a structure to access and modify values.
-🔹 Advanced Level
+
+🔹 Advanced Level:-
+
 Pass a structure to a function and print its details.
+
 Pass a structure using a pointer and modify its values inside a function.
+
 Return a structure from a function (e.g., add two Time values).
+
 Use typedef to simplify structure declarations.
+
 Create an array of structures, update a record (search by roll number), and display updated data.
 
 💡 “Mastering structures is not about syntax—it's about learning how to organize data and think clearly.”
